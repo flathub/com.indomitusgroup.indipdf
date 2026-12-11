@@ -191,9 +191,9 @@ modules:
     sources:
       - type: archive
         only-arches: [x86_64]
-        url: https://downloads.indomitusgroup.com/indipdf/indipdf-2.7.0-linux-x86_64.tar.gz
-        sha256: 1fc49618c59b6273c9dd682a848a00ac7985102e51eb9f6f4ae18e436af6e7c4
+        url: https://downloads.indomitusgroup.com/indipdf/indipdf-2.8.0-linux-x86_64.tar.gz
+        sha256: 60911e9c979ebdf35b91d7e92e8650bd22721e910bf6c18233fb2e674626ba9c
       - type: archive
         only-arches: [aarch64]
-        url: https://downloads.indomitusgroup.com/indipdf/indipdf-2.7.0-linux-aarch64.tar.gz
-        sha256: 682a04eb222f5cf6ac904eeff3336ebff93fcf98c5ad61c56515a2c35a6c75c2
+        url: https://downloads.indomitusgroup.com/indipdf/indipdf-2.8.0-linux-aarch64.tar.gz
+        sha256: 78ee9fd3c030ee43023d28d6bdfe99a3673d82fcf941e4e3692aff1855204f24
